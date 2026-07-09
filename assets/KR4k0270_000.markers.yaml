@@ -1,0 +1,83 @@
+canonical_identifier: bkk:krp/KR4k0270/bkk/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: ''}
+  - {type: paragraph-break, offset: 0, content: '', id: KR4k0270_kf_000-p.0, role: open}
+  - {type: line-break, offset: 0, content: '', id: ''}
+  - {type: 'tls:seg', offset: 0, content: '', id: KR4k0270_kf_000-p.0s.0}
+  - {type: page-break, offset: 0, content: '', id: ''}
+  - {type: line-break, offset: 0, content: '', id: ''}
+  - {type: paragraph-break, offset: 4, content: '', id: KR4k0270_kf_000-p.0_end, role: close}
+  - {type: paragraph-break, offset: 4, content: '', id: KR4k0270_kf_000-p.1, role: open}
+  - {type: line-break, offset: 4, content: '', id: ''}
+  - {type: 'tls:seg', offset: 4, content: '', id: KR4k0270_kf_000-p.1s.0}
+  - {type: punctuation, offset: 4, content: （, id: ''}
+  - {type: punctuation, offset: 5, content: ）, id: ''}
+  - {type: line-break, offset: 8, content: '', id: ''}
+  - {type: page-break, offset: 8, content: '', id: ''}
+  - {type: line-break, offset: 8, content: '', id: ''}
+  - {type: paragraph-break, offset: 8, content: '', id: KR4k0270_kf_000-p.1_end, role: close}
+  - {type: paragraph-break, offset: 8, content: '', id: KR4k0270_kf_000-p.2, role: open}
+  - {type: line-break, offset: 8, content: '', id: ''}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR4k0270_kf_000-p.2s.0}
+  - {type: substitution, offset: 9, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
+  - {type: line-break, offset: 10, content: '', id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: …, id: ''}
+  - {type: punctuation, offset: 12, content: '0', id: ''}
+  - {type: punctuation, offset: 12, content: '1', id: ''}
+  - {type: line-break, offset: 12, content: '', id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: …, id: ''}
+  - {type: punctuation, offset: 14, content: '3', id: ''}
+  - {type: punctuation, offset: 14, content: '8', id: ''}
+  - {type: line-break, offset: 14, content: '', id: ''}
+  - {type: page-break, offset: 14, content: '', id: ''}
+  - {type: line-break, offset: 14, content: '', id: ''}
+  - {type: paragraph-break, offset: 14, content: '', id: KR4k0270_kf_000-p.2_end, role: close}
+  back: []
+hash: sha256:92afa79d0e0c606cbfcf2f7450e27baa9a74a1c687d9f0368576fc792f74ef56

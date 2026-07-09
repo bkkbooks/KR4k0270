@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR4k0270/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0270/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0270_000-kf.yaml, hash: 'sha256:23cdcffa2204da6e26514200eaf9103ce5770ee71d849ba9740e9331db6de838'}
+  - {seq: 1, filename: KR4k0270_001-kf.yaml, hash: 'sha256:ef74addabbd61acbefe1fddd26291ac44e27d58a56bd9164e46a8807a0bbd9cd'}
+  - {seq: 2, filename: KR4k0270_002-kf.yaml, hash: 'sha256:5353d3e2f2843459b09078aa1eb024abec63122820c9e03c8d8668fe5c9b0e1e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0270_000-kf.markers.yaml, hash: 'sha256:6105dcf472f19cfa68abb45edf952d32d11c7ed38022a95ac5534fb244de9271'}
+  - {seq: 1, role: markers, filename: assets/KR4k0270_001-kf.markers.yaml, hash: 'sha256:3f0e90c167377e9bfc70976137f6998d4e77d637fe4fc72a31d97fdb1b8ae5eb'}
+  - {seq: 2, role: markers, filename: assets/KR4k0270_002-kf.markers.yaml, hash: 'sha256:aff1ec047f6adf0ee6467b22fd72428f7f6ac163fdbf4221fa24435636369d92'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0270_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 14
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0270_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 21734
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0270_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 18773
+  label: 卷下
+  type: section
+  level: 1
+metadata:
+  title: 鴉片事略
+  identifiers:
+    krp: KR4k0270
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0270.xml
+  edition:
+    short: kf
+hash: sha256:06b6b607cf9ac8f140b5c2077e79f28c8586f6ecd87cc7ff987f182a51aef528

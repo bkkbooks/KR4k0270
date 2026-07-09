@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0270/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 鴉片事略清李圭著目錄卷上卷下
+  hash: sha256:c771f0778f3a282bff13117f3fe30c640e6b77630e45b9e9c8132b7b92630076
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0270_kf_000-h.1}
+metadata:
+  title: 鴉片事略
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0270.xml
+hash: sha256:23cdcffa2204da6e26514200eaf9103ce5770ee71d849ba9740e9331db6de838
